@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Šťastný nový rok 2027 – Bělá pod Bezdězem">
 <meta property="og:description" content="Otevři kliknutím">
-<meta property="og:image" content="https://m-str15.github.io/silvestr-novy-rok-bela-pod-bezdezem/preview.jpg?v=5">
+<meta property="og:image" content="https://m-str15.github.io/silvestr-novy-rok-bela-pod-bezdezem/preview.jpg?v=6">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://m-str15.github.io/silvestr-novy-rok-bela-pod-bezdezem/">
@@ -86,7 +86,7 @@ function build(){
  x.save();x.translate(W/2,hz);x.scale(1,.3);g=x.createRadialGradient(0,0,0,0,0,W*.6);g.addColorStop(0,'rgba(255,140,70,.35)');g.addColorStop(1,'rgba(255,140,70,0)');x.fillStyle=g;x.fillRect(-W,-W,W*2,W*2);x.restore();
  x.globalCompositeOperation='source-over';
  const HH=630*Math.min(H/630,W/Math.min(1000,Math.max(700,W)));
- {const u=HH/630,hx=W-215*u,y0=hz-128*u;
+ {const u=HH/630,hx=W-215*u,y0=hz-128*u;x.save();x.translate(hx,hz);x.scale(1.16,1.16);x.translate(-hx,-hz);
   {const yt=hz-152*u,g=x.createLinearGradient(0,yt,0,hz);g.addColorStop(0,'#070820');g.addColorStop(1,'#231a46');x.fillStyle=g;
    x.beginPath();x.moveTo(hx-345*u,hz+2);x.bezierCurveTo(hx-300*u,hz-20*u,hx-268*u,hz-84*u,hx-234*u,hz-118*u);
    x.bezierCurveTo(hx-222*u,hz-132*u,hx-212*u,yt,hx-196*u,yt);x.bezierCurveTo(hx-178*u,yt,hx-170*u,hz-134*u,hx-158*u,hz-122*u);
@@ -120,7 +120,7 @@ function build(){
    // decentně rozsvícená okna
    x.fillStyle='rgba(255,200,125,.6)';R(-14,-24,3,7);R(14,-21,2.6,6);R(34,-52,2.6,6)}
   x.restore();
-  hg=x.createLinearGradient(0,hz-60*u,0,hz);hg.addColorStop(0,'rgba(120,70,140,0)');hg.addColorStop(1,'rgba(120,70,140,.5)');x.fillStyle=hg;x.fillRect(hx-310*u,hz-60*u,620*u,62*u)}
+  hg=x.createLinearGradient(0,hz-60*u,0,hz);hg.addColorStop(0,'rgba(120,70,140,0)');hg.addColorStop(1,'rgba(120,70,140,.5)');x.fillStyle=hg;x.fillRect(hx-310*u,hz-60*u,620*u,62*u);x.restore()}
  for(const q of [[.075,.05,'#1b1840',.0045,.013],[.035,.03,'#14123a',.007,.019]]){x.fillStyle=q[2];x.beginPath();x.moveTo(0,hz+2);for(let i=0;i<=W;i+=5)x.lineTo(i,hz-HH*q[0]-Math.sin(i*q[3]+2)*HH*q[1]-Math.sin(i*q[4])*HH*q[1]*.4);x.lineTo(W,hz+2);x.fill()}
  g=x.createLinearGradient(0,hz,0,H);g.addColorStop(0,'#46557f');g.addColorStop(.35,'#27335c');g.addColorStop(1,'#0e1430');x.fillStyle=g;x.fillRect(0,hz,W,H-hz);
  for(let i=0;i<700;i++){x.fillStyle=`rgba(255,255,255,${sr()*.8})`;x.fillRect(sr()*W,hz+sr()*(H-hz),1.3,1.3)}
