@@ -7,7 +7,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Šťastný nový rok 2027 – Bělá pod Bezdězem">
 <meta property="og:description" content="Otevři kliknutím">
-<meta property="og:image" content="https://m-str15.github.io/silvestr-novy-rok-bela-pod-bezdezem/preview.jpg?v=4">
+<meta property="og:image" content="https://m-str15.github.io/silvestr-novy-rok-bela-pod-bezdezem/preview.jpg?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://m-str15.github.io/silvestr-novy-rok-bela-pod-bezdezem/">
@@ -88,17 +88,37 @@ function build(){
  const HH=630*Math.min(H/630,W/Math.min(1000,Math.max(700,W)));
  {const u=HH/630,hx=W-215*u,y0=hz-128*u;
   {const yt=hz-152*u,g=x.createLinearGradient(0,yt,0,hz);g.addColorStop(0,'#070820');g.addColorStop(1,'#231a46');x.fillStyle=g;
-   x.beginPath();x.moveTo(hx-340*u,hz+2);x.quadraticCurveTo(hx-250*u,hz-50*u,hx-196*u,yt);x.quadraticCurveTo(hx-160*u,hz-98*u,hx-98*u,hz-86*u);
-   x.bezierCurveTo(hx-84*u,hz-118*u,hx-70*u,y0,hx-48*u,y0);x.lineTo(hx+48*u,y0);x.bezierCurveTo(hx+86*u,y0,hx+110*u,hz-52*u,hx+320*u,hz+2);x.fill();
-   x.strokeStyle='rgba(255,205,140,.12)';x.lineWidth=Math.max(1,1.2*u);x.beginPath();x.moveTo(hx-196*u,yt);x.quadraticCurveTo(hx-160*u,hz-98*u,hx-98*u,hz-86*u);x.bezierCurveTo(hx-84*u,hz-118*u,hx-70*u,y0,hx-48*u,y0);x.lineTo(hx+48*u,y0);x.stroke()}
+   x.beginPath();x.moveTo(hx-345*u,hz+2);x.bezierCurveTo(hx-300*u,hz-20*u,hx-268*u,hz-84*u,hx-234*u,hz-118*u);
+   x.bezierCurveTo(hx-222*u,hz-132*u,hx-212*u,yt,hx-196*u,yt);x.bezierCurveTo(hx-178*u,yt,hx-170*u,hz-134*u,hx-158*u,hz-122*u);
+   x.bezierCurveTo(hx-136*u,hz-102*u,hx-120*u,hz-88*u,hx-98*u,hz-86*u);
+   x.bezierCurveTo(hx-90*u,hz-118*u,hx-80*u,y0,hx-60*u,y0);x.lineTo(hx+60*u,y0);x.bezierCurveTo(hx+98*u,y0,hx+116*u,hz-52*u,hx+320*u,hz+2);x.closePath();x.fill();
+   x.save();x.clip();x.fillStyle='rgba(6,7,24,.55)';for(let k=0;k<420;k++){const tx=hx+(-330+sr()*640)*u,ty=hz-sr()*sr()*96*u,th=(5+sr()*6)*u;x.beginPath();x.moveTo(tx-2.4*u,ty);x.lineTo(tx,ty-th);x.lineTo(tx+2.4*u,ty);x.fill()}
+   const fg=x.createLinearGradient(0,hz-70*u,0,hz);fg.addColorStop(0,'rgba(90,60,120,0)');fg.addColorStop(1,'rgba(90,60,120,.35)');x.fillStyle=fg;x.fillRect(hx-350*u,hz-70*u,700*u,72*u);x.restore();
+   x.strokeStyle='rgba(255,205,140,.14)';x.lineWidth=Math.max(1,1.2*u);x.beginPath();x.moveTo(hx-234*u,hz-118*u);x.bezierCurveTo(hx-222*u,hz-132*u,hx-212*u,yt,hx-196*u,yt);x.bezierCurveTo(hx-178*u,yt,hx-170*u,hz-134*u,hx-158*u,hz-122*u);x.bezierCurveTo(hx-136*u,hz-102*u,hx-120*u,hz-88*u,hx-98*u,hz-86*u);x.bezierCurveTo(hx-90*u,hz-118*u,hx-80*u,y0,hx-60*u,y0);x.lineTo(hx+60*u,y0);x.stroke()}
   {x.save();x.globalCompositeOperation='lighter';const rg=x.createRadialGradient(hx,y0-40*u,0,hx,y0-40*u,120*u);rg.addColorStop(0,'rgba(255,190,110,.05)');rg.addColorStop(1,'rgba(255,170,90,0)');x.fillStyle=rg;x.fillRect(hx-130*u,y0-170*u,260*u,220*u);x.restore()}
-  x.save();x.translate(hx,y0+2*u);x.scale(1.12,1.12);x.translate(-hx,-y0);
-  let hg=x.createLinearGradient(0,y0-72*u,0,y0);hg.addColorStop(0,'#3d3a52');hg.addColorStop(1,'#6a5a52');x.fillStyle=hg;
-  x.fillRect(hx-42*u,y0-12*u,84*u,14*u);for(let k=0;k<10;k++)x.fillRect(hx-42*u+k*8.6*u,y0-17*u,4.6*u,6*u);
-  x.fillRect(hx+8*u,y0-64*u,18*u,54*u);for(let k=0;k<4;k++)x.fillRect(hx+8*u+k*5.2*u,y0-69*u,3*u,6*u);
-  x.beginPath();x.moveTo(hx-32*u,y0-10*u);x.lineTo(hx-32*u,y0-40*u);x.lineTo(hx-28*u,y0-43*u);x.lineTo(hx-24*u,y0-39*u);x.lineTo(hx-20*u,y0-44*u);x.lineTo(hx-19*u,y0-10*u);x.fill();
-  x.fillRect(hx-14*u,y0-27*u,20*u,20*u);x.beginPath();x.moveTo(hx-15*u,y0-27*u);x.lineTo(hx-8*u,y0-40*u);x.lineTo(hx-4*u,y0-33*u);x.lineTo(hx+1*u,y0-37*u);x.lineTo(hx+7*u,y0-27*u);x.fill();
-  x.fillStyle='rgba(30,20,28,.8)';for(const wy of [-52,-34,-20])x.fillRect(hx+15*u,y0+wy*u,3*u,7*u);x.fillRect(hx-7*u,y0-20*u,4*u,9*u);x.fillRect(hx-28*u,y0-26*u,3*u,7*u);
+  x.save();x.translate(hx,y0+2*u);x.scale(1.22,1.22);x.translate(-hx,-y0);
+  {const R=(a,b,w,h)=>x.fillRect(hx+a*u,y0+b*u,w*u,h*u),P=(...q)=>{x.beginPath();for(let i=0;i<q.length;i+=2)i?x.lineTo(hx+q[i]*u,y0+q[i+1]*u):x.moveTo(hx+q[i]*u,y0+q[i+1]*u);x.closePath();x.fill()};
+   const hg2=x.createLinearGradient(0,y0-76*u,0,y0);hg2.addColorStop(0,'#403d57');hg2.addColorStop(1,'#6b5b54');x.fillStyle=hg2;
+   // hradba s cimbuřím
+   R(-50,-13,100,15);for(let k=0;k<17;k++)R(-50+k*6.1,-17,3.4,5);
+   // kulatá (Čertova) věž
+   R(-47,-40,15,30);R(-49,-43,19,4);for(let k=0;k<4;k++)R(-49+k*5.3,-47,3,5);
+   // královský palác se zbortěnou střechou
+   R(-29,-30,34,19);P(-31,-30,-14,-45,-8,-39,-3,-43,7,-30);R(-17,-52,2.6,8);
+   // kaple sv. Michaela s apsidou
+   R(5,-26,17,14);P(4,-26,13,-37,22,-26);P(22,-26,28,-19,22,-12);
+   // Velká věž s ochozem
+   R(26,-68,19,57);R(24,-72,23,5);for(let k=0;k<5;k++)R(24+k*5.2,-77,3,6);
+   // malá předsunutá bašta vpravo
+   R(46,-26,9,15);P(45,-26,50.5,-33,56,-26);
+   // světlo na pravých hranách (měsíc)
+   x.fillStyle='rgba(255,215,165,.22)';R(43,-68,2,57);R(-34,-40,2,30);R(3,-30,2,19);R(20,-26,2,14);
+   // spáry kamene
+   x.fillStyle='rgba(0,0,0,.2)';for(const yy of [-58,-46,-34,-22])R(26,yy,19,.9);for(const yy of [-34,-24])R(-47,yy,15,.9);
+   // střílny a okénka
+   x.fillStyle='rgba(20,14,24,.85)';R(33,-62,2.6,7);R(33,-44,2.6,7);R(33,-26,2.6,7);R(-41,-34,2.4,6);R(-41,-22,2.4,6);R(-3,-24,3,7);R(-25,-24,3,7);R(11,-22,2.6,6);R(48.6,-22,2.2,5);
+   // decentně rozsvícená okna
+   x.fillStyle='rgba(255,200,125,.6)';R(-14,-24,3,7);R(14,-21,2.6,6);R(34,-52,2.6,6)}
   x.restore();
   hg=x.createLinearGradient(0,hz-60*u,0,hz);hg.addColorStop(0,'rgba(120,70,140,0)');hg.addColorStop(1,'rgba(120,70,140,.5)');x.fillStyle=hg;x.fillRect(hx-310*u,hz-60*u,620*u,62*u)}
  for(const q of [[.075,.05,'#1b1840',.0045,.013],[.035,.03,'#14123a',.007,.019]]){x.fillStyle=q[2];x.beginPath();x.moveTo(0,hz+2);for(let i=0;i<=W;i+=5)x.lineTo(i,hz-HH*q[0]-Math.sin(i*q[3]+2)*HH*q[1]-Math.sin(i*q[4])*HH*q[1]*.4);x.lineTo(W,hz+2);x.fill()}
